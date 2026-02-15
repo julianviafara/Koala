@@ -1,0 +1,6 @@
+:root {
+  --bg-main: #121212; /* Dark background */
+  --bg-card: #1e1e1e; /* Slightly lighter for divs */
+  --color-title: #ff7eb9; /* The "Koala" Pink accent */
+  --color-text: #e0e0e0; /* Easy-on-the-eyes text */
+}
