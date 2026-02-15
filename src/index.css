@@ -1,8 +1,8 @@
 :root {
-  --bg-main: #121212; /* Dark background */
-  --bg-card: #1e1e1e; /* Slightly lighter for divs */
-  --color-title: #ff7eb9; /* The "Koala" Pink accent */
-  --color-text: #e0e0e0; /* Easy-on-the-eyes text */
+  --bg-main: #0b0e14;
+  --bg-card: #161b22;
+  --color-title: #a855f7;
+  --color-text: #60a5fa;
 }
 
 body {
@@ -53,4 +53,42 @@ footer {
 }
 .space {
   height: 300px; /* Space for fixed header and footer */
+}
+
+.lgbt-loader {
+  position: fixed;
+  width: 80%;
+  height: fit-content;
+  left: 10%;
+  border-radius: 10px;
+  border: white 2px solid;
+  text-align: center;
+  color: white;
+  text-shadow: var(--bg-main) 2px 2px 4px;
+  /* Hard-stop stripes: Red, Orange, Yellow, Green, Blue, Violet */
+  background: linear-gradient(
+    to right,
+    #e40303 16.6%,
+    #ff8c00 16.6% 33.2%,
+    #ffed00 33.2% 49.8%,
+    #008026 49.8% 66.4%,
+    #24408e 66.4% 83%,
+    #732982 83%
+  );
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
